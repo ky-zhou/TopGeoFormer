@@ -1,5 +1,5 @@
 
-# TopGeoFormer
+# Preserving Topological and Geometric Embeddings for Point Cloud Recovery
 
 [Paper](https://arxiv.org/abs/2507.19121)
 
