@@ -1,0 +1,9 @@
+argparse
+easydict
+h5py
+matplotlib
+opencv-python
+pprint
+scipy
+transforms3d
+tqdm

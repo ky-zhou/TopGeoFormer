@@ -1,0 +1,10 @@
+python main.py --test --scene kitti --sceneid Campus_0000000015
+python main.py --test --scene kitti --sceneid Campus_0000000016
+python main.py --test --scene kitti --sceneid Campus_0000000025
+python main.py --test --scene kitti --sceneid Campus_0000000044
+python main.py --test --scene kitti --sceneid City_0000000011
+python main.py --test --scene kitti --sceneid City_0000000026
+python main.py --test --scene kitti --sceneid Residential_0000000010
+python main.py --test --scene kitti --sceneid Residential_0000000018
+python main.py --test --scene kitti --sceneid Road_0000000018
+python main.py --test --scene kitti --sceneid Road_0000000048
